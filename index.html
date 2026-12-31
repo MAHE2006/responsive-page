@@ -4,49 +4,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
+    <title>My Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <h1>My Portfolio</h1>
-    <nav>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+<div class="page-container" id="pageContainer">
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>I am a Computer Science student interested in full stack development.</p>
+    <!-- View buttons -->
+    <div class="view-controls">
+        <button onclick="setView('desktop')">Desktop View</button>
+        <button onclick="setView('mobile')">Mobile View</button>
+    </div>
 
-    <h3>Technical Skills</h3>
-    <ul>
-        <li>HTML and CSS</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>Java</li>
-    </ul>
-</section>
+    <!-- Header -->
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-<section id="education">
-    <h2>Education</h2>
-    <p>B.E Computer Science and Engineering</p>
-    <p>College: ABC Engineering College</p>
-</section>
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
 
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Email: student@gmail.com</p>
-    <p>Phone: 9876543210</p>
-</section>
 
-<footer>
-    <p>© 2026 My Portfolio</p>
-</footer>
+        <p>
+            I am a Computer Science student interested in
+            full stack development and emerging technologies.
+        </p>
+
+        <h3>Technical Skills</h3>
+        <ul>
+            <li>HTML and CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+        </ul>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Educational Qualifications</h2>
+
+        <div class="education-item">
+            <h3>10th Standard</h3>
+            <p>Year of Passing: 2022</p>
+        </div>
+
+        <div class="education-item">
+            <h3>12th Standard</h3>
+            <p>Year of Passing: 2024</p>
+        </div>
+
+        <div class="education-item">
+            <h3>B.E Computer Science and Engineering</h3>
+            <p>Year of Completion: 2028</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+
+            <label for="name">Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>

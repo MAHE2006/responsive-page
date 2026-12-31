@@ -1,5 +1,5 @@
 
-/* Reset */
+/* General styling */
 * {
     margin: 0;
     padding: 0;
@@ -12,29 +12,60 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6fb;
+    background: #eef2f7;
     color: #333;
-    line-height: 1.6;
+    padding: 15px;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    transition: max-width 0.3s ease;
+}
+
+/* View buttons */
+.view-controls {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.view-controls button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.view-controls button:hover {
+    background: #1e40af;
+}
+
+/* Mobile preview */
+.page-container.mobile-view {
+    max-width: 390px;
 }
 
 /* Header */
 header {
-    background-color: #172554;
+    background: #172554;
     color: white;
-    padding: 25px 20px;
+    padding: 25px;
     text-align: center;
+    border-radius: 8px 8px 0 0;
 }
 
 header h1 {
     margin-bottom: 15px;
-    font-size: 32px;
 }
 
-/* Navigation */
 nav {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 25px;
     flex-wrap: wrap;
 }
 
@@ -48,34 +79,36 @@ nav a:hover {
     color: #93c5fd;
 }
 
-/* Main sections */
+/* Sections */
 section {
-    background-color: white;
-    width: 85%;
-    max-width: 850px;
-    margin: 30px auto;
+    background: white;
+    width: 100%;
+    margin: 20px auto;
     padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
-    text-align: left;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
 }
 
 section h2 {
+    text-align: center;
     color: #172554;
     margin-bottom: 20px;
-    text-align: center;
 }
 
 section h3 {
-    color: #1e40af;
-    margin: 20px 0 10px;
+    color: #2563eb;
+    margin: 15px 0 10px;
+}
+
+section p {
+    line-height: 1.7;
 }
 
 /* Profile image */
 img {
     display: block;
-    width: 150px;
-    height: 150px;
+    width: 140px;
+    height: 140px;
     object-fit: cover;
     border-radius: 50%;
     margin: 15px auto;
@@ -90,24 +123,78 @@ li {
     margin: 8px 0;
 }
 
-/* Footer */
-footer {
-    background-color: #172554;
-    color: white;
-    text-align: center;
-    padding: 18px;
-    margin-top: 30px;
+/* Education */
+.education-item {
+    background: #f1f5f9;
+    padding: 15px;
+    margin: 12px 0;
+    border-left: 4px solid #2563eb;
+    border-radius: 5px;
 }
 
-/* Tablet and mobile responsiveness */
+/* Contact form */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+form button {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background: #1e40af;
+}
+
+/* Footer */
+footer {
+    background: #172554;
+    color: white;
+    padding: 18px;
+    text-align: center;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Responsive design */
 @media screen and (max-width: 600px) {
+
+    body {
+        padding: 8px;
+    }
 
     header {
         padding: 20px 10px;
     }
 
     header h1 {
-        font-size: 25px;
+        font-size: 24px;
     }
 
     nav {
@@ -119,17 +206,16 @@ footer {
     }
 
     section {
-        width: 92%;
-        padding: 20px;
-        margin: 20px auto;
+        padding: 20px 15px;
+        margin: 15px auto;
     }
 
     section h2 {
         font-size: 21px;
     }
 
-    img {
-        width: 120px;
-        height: 120px;
+    .view-controls button {
+        padding: 9px 12px;
+        font-size: 13px;
     }
 }
